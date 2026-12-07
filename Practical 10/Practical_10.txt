@@ -1,0 +1,31 @@
+Experiment No. – 10
+ 
+Aim : 
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks. 
+ 
+Concept Used: 
+1.Use of decision-making statements in C. 
+2.Use of if-else statements. 
+3.Use of else-if ladder to calculate grades based on marks. 
+4.Use of switch-case to display grade remarks. 
+5.Use of relational operators (>=, <). 
+6.Taking user input using scanf(). 
+7.Displaying results using printf(). 
+
+4 Stages of C Compilation Flow
+
+1. Preprocessing (grade_calculator.c -> grade_calculator.i)
+   Command: gcc -E grade_calculator.c -o grade_calculator.i
+   Action: Strips comments and inserts <stdio.h> header declarations (printf, scanf) into the source file.
+
+2. Compilation (grade_calculator.i -> grade_calculator.s)
+   Command: gcc -S grade_calculator.i -o grade_calculator.s
+   Action: Checks syntax, validates boolean expressions in the if-else ladder and constant integer/char labels in switch-case, and generates Assembly conditional jumps/jump tables.
+
+3. Assembly (grade_calculator.s -> grade_calculator.o)
+   Command: gcc -c grade_calculator.s -o grade_calculator.o
+   Action: Converts Assembly comparison and branch instructions into machine-level binary object code.
+
+4. Linking (grade_calculator.o -> grade_calculator / grade_calculator.exe)
+   Command: gcc grade_calculator.o -o grade_calculator
+   Action: Links object code with the C Standard Library (printf, scanf) to produce the final executable.
