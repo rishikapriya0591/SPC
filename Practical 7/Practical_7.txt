@@ -1,0 +1,31 @@
+Experiment No : 7
+ 
+Aim : 
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly. 
+ 
+Concept Used: 
+1.Arithmetic operators: Addition (+), subtraction (-), multiplication (*), division (/) and modulus (%). 
+2.Relational operators: Greater than (>), less than (<), equal to (==), not equal to (!=). 
+3.Logical operators: AND (&&), OR (||) and NOT (!). 
+4.Assignment operators: (=, +=, -=, *=). 
+5.Increment and decrement operators: (++, --). 
+6.Bitwise operators: AND (&), OR (|), XOR (^), left shift (<<) and right shift (>>). 
+7.Displaying results using printf(). 
+
+4 Stages of C Compilation Flow 
+
+1. Preprocessing (operators_demo.c -> operators_demo.i)
+   Command: gcc -E operators_demo.c -o operators_demo.i
+   Action: Strips comments and inserts <stdio.h> header declarations (printf) into the source file.
+
+2. Compilation (operators_demo.i -> operators_demo.s)
+   Command: gcc -S operators_demo.i -o operators_demo.s
+   Action: Checks operator precedence/syntax, evaluates constant expressions, and converts arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations into Assembly instructions.
+
+3. Assembly (operators_demo.s -> operators_demo.o)
+   Command: gcc -c operators_demo.s -o operators_demo.o
+   Action: Converts Assembly instructions (ADD, SUB, IMUL, IDIV, CMP, AND, OR, XOR, SHL, SHR) into machine-level binary object code.
+
+4. Linking (operators_demo.o -> operators_demo / operators_demo.exe)
+   Command: gcc operators_demo.o -o operators_demo
+   Action: Links object code with the C Standard Library (printf) to produce the final executable.
