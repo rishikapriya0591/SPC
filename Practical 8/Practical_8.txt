@@ -1,0 +1,32 @@
+Experiment No. 8
+ 
+Aim : 
+Write a program using ternary operator to find the maximum of three numbers. 
+Perform type casting between int, float, and char types. 
+ 
+Concept Used: 
+1.Understanding the ternary (conditional) operator (?:). 
+2.Finding the maximum of three numbers using nested ternary operators. 
+3.Understanding type casting in C. 
+4.Converting int to float. 
+5.Converting float to int. 
+6.Converting char to int using ASCII values. 
+7.Displaying results using printf(). 
+
+4 Stages of C Compilation Flow
+
+1. Preprocessing (ternary_typecast.c -> ternary_typecast.i)
+   Command: gcc -E ternary_typecast.c -o ternary_typecast.i
+   Action: Strips comments and inserts <stdio.h> header declarations (printf) into the source file.
+
+2. Compilation (ternary_typecast.i -> ternary_typecast.s)
+   Command: gcc -S ternary_typecast.i -o ternary_typecast.s
+   Action: Evaluates nested conditional (?:) expressions, applies implicit/explicit type conversion rules (int, float, char), and generates Assembly language instructions.
+
+3. Assembly (ternary_typecast.s -> ternary_typecast.o)
+   Command: gcc -c ternary_typecast.s -o ternary_typecast.o
+   Action: Converts Assembly comparison, conditional jump/move, and type-conversion instructions into machine-level binary object code.
+
+4. Linking (ternary_typecast.o -> ternary_typecast / ternary_typecast.exe)
+   Command: gcc ternary_typecast.o -o ternary_typecast
+   Action: Links object code with the C Standard Library (printf) to produce the final executable.
