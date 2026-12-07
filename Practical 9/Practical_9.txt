@@ -1,0 +1,34 @@
+Experiment No. 9
+
+Aim : 
+Write a program to evaluate each of the following equations. 
+(i)	V = u + at 
+(ii)	S = ut+1/2at2 
+(iii)	T = 2*a+(b**1/2)+9c  
+(iv)	H = (b2)**1/2+p2 
+ 
+Concept Used: 
+1.Use of arithmetic operators (+, -, *, /). 
+2.Declaration and initialization of variables. 
+3.Evaluation of mathematical expressions. 
+4.Understanding operator precedence. 
+5.Taking input using scanf(). 
+6.Displaying results using printf(). 
+ 
+4 Stages of C Compilation Flow
+
+1. Preprocessing (evaluate_equations.c -> evaluate_equations.i)
+   Command: gcc -E evaluate_equations.c -o evaluate_equations.i
+   Action: Strips comments and inserts <stdio.h> and <math.h> header declarations (printf, sqrt, pow) into the source file.
+
+2. Compilation (evaluate_equations.i -> evaluate_equations.s)
+   Command: gcc -S evaluate_equations.i -o evaluate_equations.s
+   Action: Checks algebraic expression syntax, floating-point types, and function prototypes, then translates the equations into Assembly language instructions.
+
+3. Assembly (evaluate_equations.s -> evaluate_equations.o)
+   Command: gcc -c evaluate_equations.s -o evaluate_equations.o
+   Action: Converts Assembly floating-point arithmetic and function-call instructions into machine-level binary object code.
+
+4. Linking (evaluate_equations.o -> evaluate_equations / evaluate_equations.exe)
+   Command: gcc evaluate_equations.o -o evaluate_equations -lm
+   Action: Links object code with the C Standard Library (printf) and the Math Library (-lm for sqrt and pow) to produce the final executable.
