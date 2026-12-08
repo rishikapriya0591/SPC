@@ -1,0 +1,41 @@
+Experiment No. 22
+ 
+Aim : 
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition. 
+ 
+ 
+(a) Store student marks, calculate total, average, highest and lowest marks 
+ 
+Concept used : 
+     1D Array + For Loop + If Condition  	
+     Array stores marks of multiple students.  	
+     for loop takes input and accesses elements.  	
+     if condition finds highest and lowest marks. 
+	 	sum calculates total marks. 
+	 	Average calculates the mean of all marks. 
+ 
+(b) Matrix Addition Using 2D Array 
+ 
+Concept used : 
+          2D Array + Nested For Loops 
+	 	2D array stores elements in rows and columns. 
+	 	Outer loop controls rows. 
+	 	Inner loop controls columns. 
+	 	Corresponding elements of both matrices are added. 
+
+C Compilation Flow (Step-by-Step):
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h> and strips comments.
+Command:
+gcc -E arrays_and_matrix.c -o arrays_and_matrix.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code into assembly instructions, generating stack frame offset calculations for the 1D and 2D arrays.
+Command:
+gcc -S arrays_and_matrix.i -o arrays_and_matrix.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly instructions into machine code (object file) with unresolved external references such as printf and scanf.
+Command:
+gcc -c arrays_and_matrix.s -o arrays_and_matrix.o
