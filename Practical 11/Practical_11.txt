@@ -1,0 +1,35 @@
+Experiment No. 11
+ 
+Aim : 
+Create a program using while loop to print the sum of first n natural numbers. 
+ 
+Concept Used :  
+While Loop in C 
+ 
+A while loop is an entry-controlled loop that repeatedly executes a block of statements as long as the given condition is true. 
+ 
+In this program, a while loop is used to calculate the sum of the first n natural numbers. 
+2. Logic / Working 
+-Take the value of n from the user. 
+-Initialize sum = 0 and i = 1. 
+-Use a while loop to add numbers from 1 to n. 
+-Increment i after every iteration. 
+-Display the final sum. 
+
+4 Stages of C Compilation Flow
+
+1. Preprocessing (sum_natural_while.c -> sum_natural_while.i)
+   Command: gcc -E sum_natural_while.c -o sum_natural_while.i
+   Action: Strips comments and inserts <stdio.h> header declarations (printf, scanf) into the source file.
+
+2. Compilation (sum_natural_while.i -> sum_natural_while.s)
+   Command: gcc -S sum_natural_while.i -o sum_natural_while.s
+   Action: Checks syntax, validates loop condition (i <= n) and accumulator logic (sum += i; i++), and generates Assembly loop labels and conditional jump instructions.
+
+3. Assembly (sum_natural_while.s -> sum_natural_while.o)
+   Command: gcc -c sum_natural_while.s -o sum_natural_while.o
+   Action: Converts Assembly comparison, addition, increment, and backward-branch instructions into machine-level binary object code.
+
+4. Linking (sum_natural_while.o -> sum_natural_while / sum_natural_while.exe)
+   Command: gcc sum_natural_while.o -o sum_natural_while
+   Action: Links object code with the C Standard Library (printf, scanf) to produce the final executable.
