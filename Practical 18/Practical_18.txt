@@ -1,0 +1,33 @@
+Experiment No. 18
+
+Aim : 
+Write programs for:  
+(a)	printing first 10 Fibonacci numbers. 
+(b)	sum of even numbers till N. 
+(c)	use break/continue/goto in a loop. 
+ 
+ 
+(a)  Printing first 10 Fibonacci numbers
+ 
+Concept used:
+For Loop 
+The Fibonacci series is a sequence in which each number is the sum of the previous two numbers. 
+
+
+(b) sum Of even numbers till N 
+ 
+Concept used: 
+For Loop + If Condition + Accumulator Variable  	
+for loop: Repeats from 1 to N.  	
+if condition: Checks whether a number is even. 
+	 	sum: Stores the total of even numbers. 
+	 	% (modulus operator): Checks the remainder. 
+ 
+(c) use break/continue/goto in a loop
+ 
+Concept used : 
+Loop Control Statements 
+There are three types of statements: 
+1.break – Terminates the loop immediately. 
+2.continue – Skips the current iteration and moves to the next iteration. 
+3.goto – Transfers control to a labelled statement. 
