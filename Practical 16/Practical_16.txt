@@ -1,18 +1,18 @@
                                Experiment No. 16
 Aim : Write a program to print the following patterns:
-(a) * 
+  (a) * 
 	  * *
 	  * * *
 	  * * * *
 	  * * * * *
 	  * * * * * *
  
-(b)             *
+  (b)             *
 	            * * 
 	          * * * 
 	        * * * * 
 	      * * * * *    
-      * * * * * *  
+        * * * * * *  
  
  
  Concept used : 
