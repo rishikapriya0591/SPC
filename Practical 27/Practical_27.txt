@@ -1,0 +1,37 @@
+Experiment No. 27
+ 
+Aim : Create a program to add two distances in inch & feet using the concept of structues. 
+ 
+Concept used : 
+     Structures (struct) + Structure Variables + Arithmetic Operations  	
+     struct: Groups feet and inches into one data type. 
+	 	Structure variables: Store two distances. 
+	 	Arithmetic operations: Add feet and inches separately. 
+	 	if condition: Converts extra inches into feet. 
+
+C Compilation Flow (Step-by-Step):
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h> and strips comments.
+Command:
+gcc -E add_distances.c -o add_distances.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code (including struct Distance member offsets and floating-point inch-to-feet conversion instructions) into assembly code.
+Command:
+gcc -S add_distances.i -o add_distances.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly instructions into machine code (object file) with unresolved external symbols such as printf and scanf.
+Command:
+gcc -c add_distances.s -o add_distances.o
+
+Stage 4: Linking (.o -> executable)
+Links add_distances.o with the C standard library (glibc) to resolve printf/scanf and create the executable binary.
+Command:
+gcc add_distances.o -o add_distances
+
+Stage 5: Execution
+Runs the compiled executable program.
+Command:
+./add_distances
