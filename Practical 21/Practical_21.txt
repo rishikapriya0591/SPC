@@ -1,0 +1,41 @@
+Experiment No. 21
+
+Aim : Experiment with auto, static, register, and extern variables. 
+ 
+Concept used : 
+
+Storage Classes in C 
+Storage classes define the scope, lifetime and storage behaviour of variables. There are four storage classes: 
+Storage class Meaning auto 	
+Default storage class for local variables static 	
+Retains its value between function calls register 	
+Suggests storing a variable in a CPU register for faster access extern 	
+Declares a global variable defined elsewhere 
+
+
+C Compilation Flow (Step-by-Step)
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h> and removes comments.
+Command:
+gcc -E storage_classes.c -o storage_classes.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code into assembly, allocating stack space for auto, .data/.bss segment space for static/extern, and register hints for register.
+Command:
+gcc -S storage_classes.i -o storage_classes.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly instructions into machine code (object file) with symbol table entries for globalVar, staticVar, and printf.
+Command:
+gcc -c storage_classes.s -o storage_classes.o
+
+Stage 4: Linking (.o -> executable)
+Resolves external symbol references (such as printf from glibc and globalVar) and creates the final executable binary.
+Command:
+gcc storage_classes.o -o storage_classes
+
+Stage 5: Execution
+Runs the compiled executable and prints the variable states across three calls.
+Command:
+./storage_classes
