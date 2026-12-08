@@ -1,0 +1,36 @@
+Experiment No. 25
+
+Aim : Use array concept to find transpose of a Matrix. 
+ 
+Concept used : 
+      2D Array + Nested For Loops 
+	 	2D array: Stores matrix elements in rows and columns. 
+	 	Nested for loops: Access each element. 
+	 	Transpose: Converts rows into columns and columns into rows. 
+
+C Compilation Flow (Step-by-Step)
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h> and strips comments.
+Command:
+gcc -E matrix_transpose.c -o matrix_transpose.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code (including row/column index swaps and stack offset calculations for matrix and transpose) into assembly code.
+Command:
+gcc -S matrix_transpose.i -o matrix_transpose.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly instructions into machine code (object file) with unresolved external symbols such as printf and scanf.
+Command:
+gcc -c matrix_transpose.s -o matrix_transpose.o
+
+Stage 4: Linking (.o -> executable)
+Links matrix_transpose.o with the C standard library (glibc) to resolve printf/scanf and create the executable binary.
+Command:
+gcc matrix_transpose.o -o matrix_transpose
+
+Stage 5: Execution
+Runs the compiled executable program.
+Command:
+./matrix_transpose
