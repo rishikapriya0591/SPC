@@ -1,0 +1,38 @@
+Experiment No. 30
+ 
+Aim : Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.  
+ 
+Concepts used :  
+String handling in C  strlen()  Finds the length of a string. 
+ 	strcat()  Joins two strings.  	
+        strcpy()  Copies one string into another.  	
+        strcmp()  Compares two strings. 
+	strrev()  Reverses a string. 
+      Header file: #include <string.h> 
+
+C Compilation Flow (Step-by-Step)
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h> and #include <string.h>, evaluates #ifndef _WIN32 conditional directives, and strips comments.
+Command:
+gcc -E string_functions_menu.c -o string_functions_menu.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code (including the switch-case jump table and do-while loop) into assembly instructions.
+Command:
+gcc -S string_functions_menu.i -o string_functions_menu.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly instructions into machine code (object file) with unresolved external references for strlen, strcpy, strcat, strcmp, and strstr.
+Command:
+gcc -c string_functions_menu.s -o string_functions_menu.o
+
+Stage 4: Linking (.o -> executable)
+Links string_functions_menu.o with the C standard library (glibc) to resolve all <stdio.h> and <string.h> symbols and create the executable binary.
+Command:
+gcc string_functions_menu.o -o string_functions_menu
+
+Stage 5: Execution
+Runs the compiled menu-driven executable program.
+Command:
+./string_functions_menu
