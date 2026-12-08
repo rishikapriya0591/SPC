@@ -1,0 +1,38 @@
+Experiment No. 26
+ 
+Aim : Implement a structure for student details. Store multiple students in an array. and display their information. 
+ 
+Concept used : 
+     Structure (struct) + Array of Structures + For Loop  	
+     struct: Groups different data types under one name.  	
+     Array of structures: Stores details of multiple students.  	
+     for loop: Takes input and displays student information.  	
+     scanf(): Accepts student details. 
+     printf(): Displays student details. 
+
+C Compilation Flow (Step-by-Step):
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h> and strips comments.
+Command:
+gcc -E student_struct.c -o student_struct.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code (calculating byte offsets and padding for struct Student fields rollNo, name, and marks) into assembly code.
+Command:
+gcc -S student_struct.i -o student_struct.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly instructions into machine code (object file) with unresolved external symbols such as printf and scanf.
+Command:
+gcc -c student_struct.s -o student_struct.o
+
+Stage 4: Linking (.o -> executable)
+Links student_struct.o with the C standard library (glibc) to resolve printf/scanf and create the executable binary.
+Command:
+gcc student_struct.o -o student_struct
+
+Stage 5: Execution
+Runs the compiled executable program.
+Command:
+./student_struct
