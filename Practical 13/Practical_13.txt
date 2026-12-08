@@ -1,0 +1,40 @@
+Experiment No. 13
+ 
+Aim : 
+Create a program to count the digits in a number and then print the reverse of the number also. 
+ 
+Concept Used : 
+While Loop, Modulus (%) Operator and Integer Division (/) in C 
+-While Loop: Used to repeat statements until the given condition becomes false. 
+-Modulus (%) Operator: Used to extract the last digit of a number. 
+-Integer Division (/) Operator: Used to remove the last digit of a number. 
+-Counter Variable: Used to count the total number of digits. 
+1.Reverse Logic: Used to reverse the digits of a number. 
+2.Logic / Working 
+3.Take a number as input from the user. 
+4.Store the original number in a temporary variable. 
+5.Initialize count = 0 and reverse = 0. 
+6.Use a while loop to extract the last digit using % 10. 
+7.Increase the count by 1. 
+8.Calculate the reverse using reverse = reverse * 10 + digit. 
+9.Remove the last digit using / 10. 
+10.Repeat until the number becomes 0. 
+11.Print the total number of digits and the reversed number. 
+
+4 Stages of C Compilation Flow
+
+1. Preprocessing (count_reverse_digits.c -> count_reverse_digits.i)
+   Command: gcc -E count_reverse_digits.c -o count_reverse_digits.i
+   Action: Strips comments and inserts <stdio.h> header declarations (printf, scanf) into the source file.
+
+2. Compilation (count_reverse_digits.i -> count_reverse_digits.s)
+   Command: gcc -S count_reverse_digits.i -o count_reverse_digits.s
+   Action: Checks syntax, validates while-loop condition (temp != 0), modulus/division arithmetic, and counter increment logic, then generates Assembly language instructions.
+
+3. Assembly (count_reverse_digits.s -> count_reverse_digits.o)
+   Command: gcc -c count_reverse_digits.s -o count_reverse_digits.o
+   Action: Converts Assembly division, remainder, multiplication, and conditional jump instructions into machine-level binary object code.
+
+4. Linking (count_reverse_digits.o -> count_reverse_digits / count_reverse_digits.exe)
+   Command: gcc count_reverse_digits.o -o count_reverse_digits
+   Action: Links object code with the C Standard Library (printf, scanf) to produce the final executable.
