@@ -1,0 +1,35 @@
+Experiment No. 29
+ 
+Aim : Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure. 
+ 
+Concept used : 
+1.	Array of Structures: Stores information of five employees using one structure array. 
+2.	Array Within Structure: Stores multiple values, such as an employee's name, inside a structure using an array. 
+
+
+C Compilation Flow (Step-by-Step)
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h>, substitutes macros (NUM_EMPLOYEES, NUM_QUARTERS), and strips comments.
+Command:
+gcc -E employee_info.c -o employee_info.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code (calculating nested byte offsets for the array of structures and the arrays inside each struct) into assembly code.
+Command:
+gcc -S employee_info.i -o employee_info.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly instructions into machine code (object file) with unresolved external symbols such as printf and scanf.
+Command:
+gcc -c employee_info.s -o employee_info.o
+
+Stage 4: Linking (.o -> executable)
+Links employee_info.o with the C standard library (glibc) to resolve printf/scanf and create the executable binary.
+Command:
+gcc employee_info.o -o employee_info
+
+Stage 5: Execution
+Runs the compiled executable program.
+Command:
+./employee_info
