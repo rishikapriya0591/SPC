@@ -1,0 +1,37 @@
+Experiment No. 23
+ 
+Aim : Practice while an array of integers is given, find all duplicates in the array. 
+ 
+Concept used : 
+     1D Array + Nested For Loops + If Condition  	
+     Array: Stores integer elements. 
+     Outer loop: Selects an element. 
+     Inner loop: Compares it with the remaining elements.  	
+     if condition: Checks whether two elements are equal. 
+
+C Compilation Flow (Step-by-Step)
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h> and strips comments.
+Command:
+gcc -E find_duplicates.c -o find_duplicates.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code (including the nested while loop jump instructions and stack offsets for arr and visited) into assembly code.
+Command:
+gcc -S find_duplicates.i -o find_duplicates.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly instructions into machine code (object file) with unresolved external references such as printf and scanf.
+Command:
+gcc -c find_duplicates.s -o find_duplicates.o
+
+Stage 4: Linking (.o -> executable)
+Links find_duplicates.o with the C standard library (glibc) to resolve printf/scanf and produce the executable binary.
+Command:
+gcc find_duplicates.o -o find_duplicates
+
+Stage 5: Execution
+Runs the compiled executable program.
+Command:
+./find_duplicates
