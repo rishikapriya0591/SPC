@@ -1,0 +1,37 @@
+Experiment No. 28
+ 
+Aim : Create a program to add two complex numbers using the concept of structures in C. 
+ 
+Concept used : 
+     Structures (struct) + Structure Variables + Arithmetic Operations      
+            A complex number has two parts: 
+	 	Real part: The ordinary number. 
+	 	Imaginary part: The number multiplied by i. 
+ 
+
+C Compilation Flow (Step-by-Step)
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h> and strips comments.
+Command:
+gcc -E add_complex.c -o add_complex.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code (including struct Complex member offsets and floating-point addition instructions) into assembly code.
+Command:
+gcc -S add_complex.i -o add_complex.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly instructions into machine code (object file) with unresolved external symbols such as printf and scanf.
+Command:
+gcc -c add_complex.s -o add_complex.o
+
+Stage 4: Linking (.o -> executable)
+Links add_complex.o with the C standard library (glibc) to resolve printf/scanf and create the executable binary.
+Command:
+gcc add_complex.o -o add_complex
+
+Stage 5: Execution
+Runs the compiled executable program.
+Command:
+./add_complex
