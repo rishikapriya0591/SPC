@@ -1,0 +1,38 @@
+Experiment No. 12
+ 
+Aim : 
+Create a program to check a number is Armstrong or not using for loop. 
+ 
+Concept Used : 
+ 
+For Loop and Armstrong Number in C 
+ 
+An Armstrong number is a number whose sum of its digits, each raised to the power of the total number of digits, is equal to the original number. 
+ 
+# Logic / Working : 
+1.	Take a number from the user. 
+2.	Store the original number in another variable. 
+3.	Count the total number of digits. 
+4.	Use a for loop to extract each digit. 
+5.	Raise each digit to the power of the total number of digits. 
+6.	Add the results. 
+7.	Compare the sum with the original number. 
+8.	If both are equal, it is an Armstrong number; otherwise, it is not. 
+
+4 Stages of C Compilation Flow
+
+1. Preprocessing (armstrong_for.c -> armstrong_for.i)
+   Command: gcc -E armstrong_for.c -o armstrong_for.i
+   Action: Strips comments and inserts <stdio.h> and <math.h> header declarations (printf, scanf, pow, round) into the source file.
+
+2. Compilation (armstrong_for.i -> armstrong_for.s)
+   Command: gcc -S armstrong_for.i -o armstrong_for.s
+   Action: Checks syntax, validates for-loop initialization/condition/increment expressions and modulus/power operations, and converts the code into Assembly language.
+
+3. Assembly (armstrong_for.s -> armstrong_for.o)
+   Command: gcc -c armstrong_for.s -o armstrong_for.o
+   Action: Converts Assembly loop labels, integer division/remainder, and floating-point power calls into machine-level binary object code.
+
+4. Linking (armstrong_for.o -> armstrong_for / armstrong_for.exe)
+   Command: gcc armstrong_for.o -o armstrong_for -lm
+   Action: Links object code with the C Standard Library (printf, scanf) and Math Library (-lm for pow, round) to produce the final executable.
