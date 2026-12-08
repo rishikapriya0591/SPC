@@ -1,0 +1,39 @@
+Experiment No. 14
+
+Aim : 
+Implement a program to generate the Fibonacci series. 
+ 
+Concept Used : 
+While Loop, Variables and Swapping in C 
+ 
+The Fibonacci series is a sequence of numbers in which each number is the sum of the previous two numbers. 
+ 
+-While Loop: Repeats the process until the required number of terms is generated. 
+-Variables: Stores the previous two numbers and the next number. 
+-Addition Operator (+): Adds the previous two numbers to generate the next term. 
+-Variable Updating: Updates the values after every iteration. 
+#Logic / Working 
+Take the number of terms (n) from the user. 
+Initialize a = 0 and b = 1. 
+Print the first two numbers of the series as needed. 
+Calculate the next number using c = a + b. 
+Update a = b and b = c. 
+Repeat until n terms are generated. 
+
+4 Stages of C Compilation Flow
+
+1. Preprocessing (fibonacci_series.c -> fibonacci_series.i)
+   Command: gcc -E fibonacci_series.c -o fibonacci_series.i
+   Action: Strips comments and inserts <stdio.h> header declarations (printf, scanf) into the source file.
+
+2. Compilation (fibonacci_series.i -> fibonacci_series.s)
+   Command: gcc -S fibonacci_series.i -o fibonacci_series.s
+   Action: Checks syntax, validates for-loop iteration and variable swap logic (next, first, second), and translates the code into Assembly language.
+
+3. Assembly (fibonacci_series.s -> fibonacci_series.o)
+   Command: gcc -c fibonacci_series.s -o fibonacci_series.o
+   Action: Converts Assembly addition, assignment, and loop branch instructions into machine-level binary object code.
+
+4. Linking (fibonacci_series.o -> fibonacci_series / fibonacci_series.exe)
+   Command: gcc fibonacci_series.o -o fibonacci_series
+   Action: Links object code with the C Standard Library (printf, scanf) to produce the final executable.
