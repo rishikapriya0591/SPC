@@ -1,0 +1,38 @@
+Experiment No. 19
+ 
+Aim : Write program to Display Prime Numbers Between Intervals Using function. 
+ 
+Concept used :      
+Nested for Loops + If-Else Condition 
+	 	Outer loop: Checks numbers between the given intervals. 
+	 	Inner loop: Checks whether each number is prime. 
+	 	if condition: Checks whether the number is divisible by another number. 
+	 	break: Stops checking once a divisor is found. 
+ 
+
+C Compilation Flow (Step-by-Step):
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h> and strips comments.
+Command:
+gcc -E prime_intervals.c -o prime_intervals.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code (both isPrime and main functions) into assembly instructions.
+Command:
+gcc -S prime_intervals.i -o prime_intervals.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly instructions into machine code (object file) with unresolved symbols like printf and scanf.
+Command:
+gcc -c prime_intervals.s -o prime_intervals.o
+
+Stage 4: Linking (.o -> executable)
+Links prime_intervals.o with the C standard library (glibc) to resolve printf/scanf and create the executable.
+Command:
+gcc prime_intervals.o -o prime_intervals
+
+Stage 5: Execution
+Runs the compiled executable binary.
+Command:
+./prime_intervals
