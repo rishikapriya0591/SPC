@@ -1,0 +1,37 @@
+Experiment No. 24
+
+Aim : Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays. 
+ 
+Concept used : 
+      2D Array + Nested For Loops 
+	 	2D array: Stores matrix elements in rows and columns. 
+	 	Outer loop: Controls rows. 
+	 	Inner loop: Controls columns. 
+	 	Third loop: Performs multiplication and addition of corresponding elements. 
+
+C Compilation Flow (Step-by-Step)
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h> and strips comments.
+Command:
+gcc -E matrix_multiplication.c -o matrix_multiplication.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code into assembly instructions with nested loop jumps and 2D array offset calculations.
+Command:
+gcc -S matrix_multiplication.i -o matrix_multiplication.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly instructions into machine code (object file) with unresolved external symbols like printf and scanf.
+Command:
+gcc -c matrix_multiplication.s -o matrix_multiplication.o
+
+Stage 4: Linking (.o -> executable)
+Links matrix_multiplication.o with the C standard library (glibc) to resolve printf/scanf and create the executable binary.
+Command:
+gcc matrix_multiplication.o -o matrix_multiplication
+
+Stage 5: Execution
+Runs the compiled executable program.
+Command:
+./matrix_multiplication
