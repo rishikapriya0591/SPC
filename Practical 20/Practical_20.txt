@@ -1,0 +1,31 @@
+Experiment No. 20
+ 
+Aim: 
+ Write user-defined functions for:          
+    (a) Calculating factorial.   
+    (b)	Checking prime number.  
+    (c)	Swapping two numbers. 
+ 
+(a) Calculating factorial.   
+ 
+Concept used : 
+      For Loop + If-Else Condition + Accumulator Variable  	for loop: Repeats multiplication.  	fact: Stores the factorial result. 
+	 	if-else: Checks whether the number is negative. 
+
+
+(b) Checking prime number. 
+ 
+Concept used : 
+     For Loop + If-Else Condition + Break Statement  	
+     for loop: Checks whether the number is divisible by other numbers.  	
+     if condition: Checks divisibility using the modulus operator (%).  	
+     break: Stops the loop when a divisor is found. 
+     if-else: Displays whether the number is prime or not. 
+
+
+(c) Swapping two numbers. 
+ 
+Concept used : 
+          Variables + Third (Temporary) Variable 
+          Swapping means exchanging the values of two variables. 
+          We use a third variable (temp) to temporarily store one value. 
